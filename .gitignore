@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode project (tracked separately)
+Couloir/
+
+# NAC icon source files (tracked separately)
+NAC-Icons/
